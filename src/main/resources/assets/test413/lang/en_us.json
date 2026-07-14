@@ -1,0 +1,13 @@
+{
+  "itemGroup.test413": "Example Mod Tab",
+  "block.test413.example_block": "Example Block",
+  "item.test413.example_item": "Example Item",
+
+  "test413.configuration.title": "Test413 Configs",
+  "test413.configuration.section.test413.common.toml": "Test413 Configs",
+  "test413.configuration.section.test413.common.toml.title": "Test413 Configs",
+  "test413.configuration.items": "Item List",
+  "test413.configuration.logDirtBlock": "Log Dirt Block",
+  "test413.configuration.magicNumberIntroduction": "Magic Number Text",
+  "test413.configuration.magicNumber": "Magic Number"
+}
